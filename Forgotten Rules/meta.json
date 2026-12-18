@@ -1,0 +1,28 @@
+{
+  "title": "Forgotten Rules",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Forgotten Rules.mp4",
+  "segmentTime": 3,
+  "subtitles": [
+    {
+      "id": "indonesian_original_forced",
+      "lang": "id",
+      "label": "Indonesia (Original Forced)",
+      "file": "subs/indonesian_original_forced.vtt",
+      "sourceFile": "Forgotten Rules.Indonesian [Original] (forced).srt",
+      "cues": 53,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Forgotten Rules.English.srt",
+      "cues": 1196,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T12:20:22Z"
+}
